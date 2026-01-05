@@ -1,0 +1,53 @@
+{
+	"info": {
+		"_postman_id": "addd7d32-834d-472f-959b-f7ae8017f66e",
+		"name": "jsonplaceholderApi",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "51150433",
+		"_collection_link": "https://manom093-6219234.postman.co/workspace/Manoj-Team's-Workspace~0d2ab0d1-1613-4964-8344-a5de6149d55a/collection/51150433-addd7d32-834d-472f-959b-f7ae8017f66e?action=share&source=collection_link&creator=51150433"
+	},
+	"item": [
+		{
+			"name": "getPostId",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8081/api/post-insights/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8081",
+					"path": [
+						"api",
+						"post-insights",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "getUserId",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8081/api/user-overview/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8081",
+					"path": [
+						"api",
+						"user-overview",
+						"1"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
